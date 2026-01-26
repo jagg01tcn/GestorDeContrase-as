@@ -1,8 +1,12 @@
-# GestorDeContraseñas
+# [nombre_proyecto]
 
 ## Descripción
 
+[descripcion_corta]
+
 Este repositorio contiene un script en Bash que implementa un **gestor de contraseñas local cifrado**, orientado a entornos Linux. El proyecto demuestra el uso de **cifrado simétrico con GPG**, control de acceso mediante hash SHA-512 y automatización de operaciones sensibles desde línea de comandos.
+
+Está pensado como ejercicio práctico de scripting aplicado a **seguridad defensiva**, gestión básica de secretos y protección de información sensible en sistemas Unix-like.
 
 ---
 
