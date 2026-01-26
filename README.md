@@ -7,21 +7,7 @@ Este repositorio contiene un script en Bash que implementa un **gestor de contra
 
 Está pensado como ejercicio práctico de scripting aplicado a **seguridad defensiva**, gestión básica de secretos y protección de información sensible en sistemas Unix-like.
 
----
-
-## Estructura del repositorio
-
-- `password_manager.sh` — Script principal del gestor de contraseñas.
-- `registro.log` — Archivo de registro cifrado (se genera automáticamente).
-- `pass.txt` — Archivo temporal en texto plano (solo existe durante ejecución).
-
----
-
-## Scripts incluidos
-
-### `password_manager.sh`
-
-#### Propósito
+## Propósito
 
 Script interactivo en Bash que permite **crear, consultar y eliminar credenciales** almacenadas localmente, asegurando que los datos sensibles permanezcan cifrados en reposo.
 
@@ -90,10 +76,9 @@ Script interactivo en Bash que permite **crear, consultar y eliminar credenciale
 
 ### Requisitos
 
-[requisitos]
 
-- Sistema Linux
-- Bash
+- `Sistema Linux`
+- `Bash`
 - `gpg`
 - `base64`
 - `awk`, `sed`, `grep`
